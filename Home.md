@@ -4,6 +4,8 @@ Pages:
 
 Error solved
 
-Version Documentation
+Version 1.0 Documentation
+
+Version 2.0 Documentation
 
 
